@@ -30,7 +30,7 @@ For every topic, I focus on:
 
 | Day       | Topic                                        | Status |
 |---        |---                                            |---|
-| Day 01    | GenAI Fundamentals and Python Prompt Builder | In Progress |
+| Day 01    | GenAI Fundamentals and Python Prompt Builder | Completed |
 
 ## Goal
 
