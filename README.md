@@ -31,7 +31,7 @@ For every topic, I focus on:
 | Day       | Topic                                        | Status |
 |---        |---                                            |---|
 | Day 01    | GenAI Fundamentals and Python Prompt Builder | Completed |
-
+| Day 02    | Neural Networks – Biological Neuron and Artificial Neuron | Completed |
 ## Goal
 
 To develop the practical skills required to design, build, test and deploy Generative AI applications.
