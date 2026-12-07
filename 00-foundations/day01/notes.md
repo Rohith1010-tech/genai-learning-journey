@@ -28,6 +28,8 @@ medium.com
 
 
 Remember: AI is the broad field. Generative AI is one part of AI.
+
+
 2. What is Machine Learning (ML)?
 Machine Learning is a subset of AI.
 
