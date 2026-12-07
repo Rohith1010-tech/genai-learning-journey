@@ -199,29 +199,7 @@ This leads to our next concept.
 
 At a simplified level, an LLM works through the following process:
 
-User prompt
-
-"Explain Generative AI"
-
-
-Tokenization
-
-Converts text into tokens
-
-
-Model processing
-
-Processes token representations and context
-
-
-Next-token prediction
-
-Calculates possible next tokens
-
-
-Generated response
-
-Produces the answer token by token
+<img width="1100" height="652" alt="image" src="https://github.com/user-attachments/assets/81c8d6c3-78c2-41cb-bc12-a1307d39351f" />
 
 
 Let's understand three important words.
