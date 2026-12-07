@@ -31,6 +31,7 @@ Remember: AI is the broad field. Generative AI is one part of AI.
 
 
 2. What is Machine Learning (ML)?
+
 Machine Learning is a subset of AI.
 
 Instead of programming every rule manually, we provide data to a computer so that it can learn patterns and make predictions.
@@ -57,6 +58,7 @@ Other examples:
 - Customer churn prediction.
 - Movie recommendations.
 3. What is Deep Learning?
+  
 Deep Learning is a subset of Machine Learning.
 
 It uses artificial neural networks with multiple layers to learn complex patterns.
@@ -82,6 +84,7 @@ Examples:
 - Language understanding.
 - Object detection.
 4. What is Generative AI?
+  
 This is one of the most important concepts in our course.
 
 Generative AI is a type of AI that can generate new content based on patterns learned during training.
@@ -109,13 +112,16 @@ orrconsulting.ai
 Practical example
 
 Suppose you enter this prompt:
+
 Write a Python program to calculate factorial.
 
 
 A Generative AI model can generate the Python code based on patterns it learned during training.
 
 Unlike a traditional spam classifier, which primarily predicts a category, a generative model produces new content.
+
 5. Understand the relationship between all four
+   
 This is an important interview question.
 Artificial Intelligence (AI)
 
@@ -140,16 +146,19 @@ Simplified learning hierarchy. Generative AI is not exclusively limited to deep 
 Make sure you understand this relationship before moving ahead.
 
 6. What are Foundation Models?
+
 A Foundation Model is a model trained on broad and large datasets that can be adapted for many different tasks.
 
 For example, imagine a model trained on a large amount of text.
 
 It can be adapted to perform:
+
 - Question answering.
 - Summarization.
 - Translation.
 - Text generation.
 - Code generation.
+  
 Instead of creating a completely new model for every task, developers can use an existing foundation model.
 
 Examples include:
@@ -169,6 +178,7 @@ Important distinction:
 - LLM: A language-focused model that processes and generates text.
 - Not every foundation model is an LLM. Some foundation models work with images, audio or multiple types of data.
 7. What is an LLM?
+  
 LLM stands for Large Language Model.
 
 It is a model trained on large amounts of text to understand and generate language.
@@ -184,8 +194,11 @@ The LLM processes your input and generates an answer.
 But how does it generate that answer?
 
 This leads to our next concept.
+
 8. How does an LLM generate a response?
+
 At a simplified level, an LLM works through the following process:
+
 User prompt
 
 "Explain Generative AI"
