@@ -33,6 +33,7 @@ For every topic, I focus on:
 | Day 01    | GenAI Fundamentals and Python Prompt Builder | Completed |
 | Day 02    | Neural Networks – Biological Neuron and Artificial Neuron | Completed |
 | Day 03   | Neural Network Architectures | Completed |
+| Day 04   | Transformers, Tokenization and Embeddings | Completed |
 ## Goal
 
 To develop the practical skills required to design, build, test and deploy Generative AI applications.
